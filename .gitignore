@@ -1,0 +1,14 @@
+# Local reader data and generated plots stay on the machine.
+/private/
+/out/
+/runs/
+.env
+.env.*
+*.local.*
+*.log
+*.svg
+!examples/*.svg
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store

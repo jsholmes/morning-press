@@ -1,0 +1,32 @@
+[
+  {
+    "reader": "Rowan",
+    "headline": "The 7 o'clock ferry",
+    "story": "The morning ferry left the quay with one passenger and seventeen bicycles. At the next stop a brass band came aboard. Nobody spoke until the boat passed the lighthouse. Then the trombone player stood up and played a single low note. Every bicycle bell rang back.",
+    "prompt": "Who brought the bicycles? Write the next line."
+  },
+  {
+    "reader": "Mira",
+    "headline": "A bakery for birds",
+    "story": "A tiny striped awning appeared over the window of the old mill. By sunrise six sparrows had formed a queue. The baker takes payment in songs and today a blackbird has paid for everyone.",
+    "prompt": "Design a sign for the baker using only curves."
+  },
+  {
+    "reader": "Pip",
+    "headline": "A fox visits the library",
+    "story": "In the atlas room a fox was sleeping on a map. A red thread ran from its paw to a dot in the sea. Beside the dot someone had written two words. Start here.",
+    "prompt": "Mark three islands on a map and name them."
+  },
+  {
+    "reader": "Sol",
+    "headline": "The clock with no hands",
+    "story": "The station clock lost both hands on a windy morning. The stationmaster found a way to keep time. At dawn he let a blue kite out over the bridge. Each hour he added one bright ribbon to its tail.",
+    "prompt": "If dawn is at six, how many ribbons fly at noon?"
+  },
+  {
+    "reader": "Bea",
+    "headline": "The smallest orchestra",
+    "story": "Rain tapped the skylight. A spoon chimed against a cup. Somewhere below the floorboards a cricket struck the first note. The whole house held its breath.",
+    "prompt": "Listen for ten seconds. What can you hear?"
+  }
+]
